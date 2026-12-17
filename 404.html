@@ -3,32 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moved to alexrajcoomar.github.io</title>
-<link rel="canonical" href="https://alexrajcoomar.github.io/">
-<meta http-equiv="refresh" content="0; url=https://alexrajcoomar.github.io/">
+<title>Moved to alexrajcoomar.net</title>
+<link rel="canonical" href="https://alexrajcoomar.net/">
 <meta name="robots" content="noindex">
+<script>
+  // Send an old link to the same page on the current site; the home page otherwise.
+  (function () {
+    var p = location.pathname.replace(/^\/+/, "");
+    if (!/^[A-Za-z0-9._\/-]*$/.test(p) || p.indexOf("..") !== -1) p = "";
+    location.replace("https://alexrajcoomar.net/" + p + location.search + location.hash);
+  })();
+</script>
+<meta http-equiv="refresh" content="2; url=https://alexrajcoomar.net/">
 <style>
   :root{color-scheme:light dark}
-  body{margin:0;display:grid;place-items:center;min-height:100vh;
-    background:#faf9f6;color:#16150f;
+  body{margin:0;display:grid;place-items:center;min-height:100vh;background:#faf9f6;color:#16150f;
     font:400 17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
   main{max-width:34rem;padding:2rem;text-align:center}
-  p.k{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#6f6c63;margin:0 0 1rem;font-weight:600}
-  h1{font-size:clamp(1.75rem,5vw,2.5rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 1rem;font-weight:660}
+  h1{font-size:clamp(1.75rem,5vw,2.5rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 1rem}
   p{color:#55524a;margin:0 0 1.5rem}
   a{color:#14509b;font-weight:600}
-  @media (prefers-color-scheme:dark){
-    body{background:#131310;color:#f7f5ef}
-    p{color:#c0bcb1} p.k{color:#948f85} a{color:#85adea}
-  }
+  a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+  @media (prefers-color-scheme:dark){body{background:#131310;color:#f7f5ef}p{color:#c0bcb1}a{color:#85adea}}
 </style>
 </head>
 <body>
 <main>
-  <p class="k">This portfolio has moved</p>
-  <h1>Alex Rajcoomar</h1>
-  <p>The site now lives at a shorter address. You should be redirected in a moment.</p>
-  <p><a href="https://alexrajcoomar.github.io/">alexrajcoomar.github.io</a></p>
+  <h1>This portfolio has moved</h1>
+  <p>It now lives at alexrajcoomar.net. You should be taken there in a moment.</p>
+  <p><a href="https://alexrajcoomar.net/">Go to alexrajcoomar.net</a></p>
 </main>
 </body>
 </html>
